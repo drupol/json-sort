@@ -20,7 +20,7 @@ rustPlatform.buildRustPackage {
     ];
   };
 
-  cargoHash = "sha256-KGzeEyHAghTcRMhr/pbFh5p6t1+V1D/nju56IseVIRw=";
+  cargoHash = "sha256-plRCR2GehwJZqC65nBLWXkkuUUIaNBuprGeW2nzTXAE=";
 
   doInstallCheck = true;
   nativeInstallCheckInputs = [ versionCheckHook ];
